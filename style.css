@@ -174,25 +174,62 @@ h3 {
 
 /* スマホ対応 */
 @media (max-width: 600px) {
+
+  /* ファーストビューのタイトル */
   .fv h1 {
     font-size: 24px;
+    line-height: 1.4;
   }
 
+  /* セクションの余白 */
   section {
     padding: 40px 16px;
   }
 
+  /* 見出し */
   section h2 {
     font-size: 24px;
+    margin-bottom: 20px;
+    line-height: 1.4;
   }
 
+  /* テキストの読みやすさ */
+  p {
+    line-height: 1.8;
+    font-size: 16px;
+  }
+
+  /* 画像のはみ出し防止＋余白 */
+  img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  /* ボタンをスマホ向けに */
   .btn {
     display: block;
     width: 100%;
     text-align: center;
+    padding: 12px 20px;
+    font-size: 16px;
   }
 
+  /* 特徴セクションの縦並び */
   .features .feature-list {
     flex-direction: column;
+    gap: 20px;
+  }
+
+  /* 料金カードの余白 */
+  .price-card {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  /* 制作の流れの余白 */
+  .flow ol li {
+    padding: 12px 0;
+    font-size: 16px;
   }
 }
