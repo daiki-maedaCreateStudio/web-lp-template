@@ -61,6 +61,23 @@ section h2 {
   transition: background 0.3s, transform 0.2s;
 }
 
+.sub-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 28px;
+  background: #f0f0f0;
+  color: #333;
+  border-radius: 6px;
+  font-size: 16px;
+  border: 2px solid #c7a8f9; /* ★メインボタンと統一する枠線 */
+  transition: 0.3s;
+}
+
+.sub-btn:hover {
+  background: #e0e0e0;
+}
+
+
 .btn:hover {
   background: #b896f0;
   transform: translateY(-2px);
